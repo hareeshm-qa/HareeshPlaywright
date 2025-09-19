@@ -1,0 +1,11 @@
+{
+    "firstname": "Hareesh",
+    "lastname": "Mulaka",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2015-01-01",
+        "checkout": "2016-01-01"
+    },
+    "additionalneeds": "pool view bolcony"
+}
